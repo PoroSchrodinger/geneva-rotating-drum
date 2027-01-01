@@ -127,3 +127,11 @@ python build_solidworks.py
 | [`first-print/`](first-print) | Dimensions of the first version, used by the checks for comparison |
 
 The CAD scripts and documentation were developed with Claude, Anthropic's AI assistant.
+
+## License
+
+© 2027 PoroSchrodinger. Everything in this repository is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); the full text is in [`LICENSE`](LICENSE).
+
+You may print, share and change these designs for non-commercial purposes, as long as you give credit, link to the license and say what you changed. For example:
+
+> Geneva Rotating Drum by PoroSchrodinger, https://github.com/PoroSchrodinger/geneva-rotating-drum, CC BY-NC 4.0
