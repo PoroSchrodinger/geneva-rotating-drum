@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+# SolidWorks lock and backup files
+~$*
+*.bak
+
+# made by make_guide.py
+mechanism/guide/pages/
+mechanism/guide/ASSEMBLY_GUIDE.html
+
+# SolidWorks files, made by build_solidworks.py
+*.[sS][lL][dD][pP][rR][tT]
+*.[sS][lL][dD][aA][sS][mM]
+*.[sS][lL][dD][dD][rR][wW]

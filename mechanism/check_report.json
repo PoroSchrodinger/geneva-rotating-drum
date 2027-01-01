@@ -1,0 +1,2896 @@
+{
+ "envelope": {
+  "x": [
+   -52.2,
+   167.067832399834
+  ],
+  "y": [
+   -25.6,
+   126.20000000000002
+  ],
+  "z": [
+   -25.616197183098592,
+   131.067832399834
+  ],
+  "size": [
+   219.267832399834,
+   151.8,
+   156.6840295829326
+  ],
+  "fits": true
+ },
+ "kinematics": {
+  "links": {
+   "ground_OM": 74.72168359987616,
+   "crank": 20.340000000000003,
+   "coupler": 71.73,
+   "rocker_MJ": 28.8
+  },
+  "grashof_margin": 5.46831640012384,
+  "crank_is_shortest": true,
+  "transmission_angle_min": 42.172321726246025,
+  "transmission_angle_at": 358.5,
+  "slot_travel": [
+   19.01240693513173,
+   45.93089447895897
+  ],
+  "slot_arc_centres": [
+   18.412406935131727,
+   46.53089447895897
+  ],
+  "slot_margin": 0.6000000000000014,
+  "bar_vertical": {
+   "theta": 14.25,
+   "psi": -89.99973591538436,
+   "during_index": true
+  },
+  "bar_horizontal": {
+   "theta": 192.75,
+   "psi": -4.442369293504052e-08,
+   "during_index": false
+  },
+  "swing_deg": 89.99973587096068,
+  "plate_corner_to_drum_sweep_while_indexing": 55.09484030416507,
+  "plate_face_to_drum_flat_at_rest": 0.4999998525698288,
+  "plate_to_platform_gap": 2.5400021006498923,
+  "geneva_pin_to_slot_bottom": 0.620000000000001,
+  "geneva_arc_to_slot_side": 2.4000000000000004,
+  "index_window_theta": [
+   306.5,
+   81.5
+  ]
+ },
+ "clearances": [
+  {
+   "a": "geneva_driver",
+   "b": "geneva_wheel",
+   "min_mm": 0.231,
+   "crank": 10,
+   "y": [
+    16.4,
+    22.4
+   ],
+   "running": true
+  },
+  {
+   "a": "rod_P",
+   "b": "carriage",
+   "min_mm": 0.239,
+   "crank": 120,
+   "y": [
+    59.0,
+    65.0
+   ],
+   "running": true
+  },
+  {
+   "a": "drum_shell",
+   "b": "stub_W",
+   "min_mm": 0.241,
+   "crank": 332,
+   "y": [
+    109.4,
+    114.2
+   ],
+   "running": true
+  },
+  {
+   "a": "drum_spacer",
+   "b": "geneva_wheel",
+   "min_mm": 0.25,
+   "crank": 327,
+   "y": [
+    37.8,
+    55.7
+   ],
+   "running": true
+  },
+  {
+   "a": "base",
+   "b": "crank_arm",
+   "min_mm": 0.25,
+   "crank": 36,
+   "y": [
+    30.2,
+    37.4
+   ],
+   "running": true
+  },
+  {
+   "a": "base",
+   "b": "rocker_front",
+   "min_mm": 0.25,
+   "crank": 328,
+   "y": [
+    30.2,
+    37.4
+   ],
+   "running": true
+  },
+  {
+   "a": "base",
+   "b": "rocker_rear",
+   "min_mm": 0.25,
+   "crank": 330,
+   "y": [
+    117.8,
+    123.0
+   ],
+   "running": true
+  },
+  {
+   "a": "base",
+   "b": "geneva_wheel",
+   "min_mm": 0.25,
+   "crank": 33,
+   "y": [
+    30.2,
+    37.4
+   ],
+   "running": true
+  },
+  {
+   "a": "carriage",
+   "b": "drum_shell",
+   "min_mm": 0.503,
+   "crank": 194,
+   "y": [
+    59.8,
+    65.0
+   ],
+   "running": false
+  },
+  {
+   "a": "carriage",
+   "b": "drum_front_plate",
+   "min_mm": 0.503,
+   "crank": 194,
+   "y": [
+    59.0,
+    59.8
+   ],
+   "running": false
+  },
+  {
+   "a": "base",
+   "b": "coupler",
+   "min_mm": 1.961,
+   "crank": 270,
+   "y": [
+    46.2,
+    46.6
+   ],
+   "running": false
+  },
+  {
+   "a": "rocker_front",
+   "b": "coupler",
+   "min_mm": 2.176,
+   "crank": 178,
+   "y": [
+    46.2,
+    46.6
+   ],
+   "running": false
+  },
+  {
+   "a": "base",
+   "b": "carriage",
+   "min_mm": 2.541,
+   "crank": 14,
+   "y": [
+    65.5,
+    69.0
+   ],
+   "running": false
+  }
+ ],
+ "overlaps": 0,
+ "too_close": 0,
+ "thinnest_walls": {
+  "01_base": 2.77,
+  "02_rocker_front": 2.41,
+  "03_rocker_rear": 2.41,
+  "04_rod_P": 2.22,
+  "05_carriage": Infinity,
+  "06_snap_pin": 2.22,
+  "07_drum_shell": Infinity,
+  "08_drum_front_plate": 2.82,
+  "09_drum_spacer": 2.77,
+  "10_geneva_wheel": 2.46,
+  "11_crank_arm": 1.87,
+  "12_coupler": 2.41,
+  "13_geneva_driver": 1.61,
+  "15_stub_axle": 2.13,
+  "16_wheel_pin": 2.22,
+  "17_crank_pin": 2.38,
+  "18_handle_pin": 1.18,
+  "T1_coupon_holes": Infinity,
+  "T2_coupon_tab": Infinity,
+  "T3_coupon_pegs": 2.82
+ },
+ "strength": {
+  "torque_Nmm": 260.0,
+  "rows": [
+   {
+    "part": "04 rod P",
+    "case": "carriage jammed: at most the carriage's force at A, plus its weight (0.22 N)",
+    "force_N": 35.17043945516818,
+    "arm_mm": 3.4,
+    "moment_Nmm": 119.57949414757181,
+    "z_mm3": 44.67612683899556,
+    "stress_MPa": 2.6765859667852148,
+    "allow_MPa": 55.0,
+    "margin": 20.54856473228066,
+    "needed": true,
+    "note": "  (below 3x; not part of this change)"
+   },
+   {
+    "part": "10 wheel hub at the front post (tube)",
+    "case": "drum jammed, pin at its entry, plus the wheel's weight and the drum's front share (0.89 N)",
+    "force_N": 48.370806219550104,
+    "arm_mm": 14.399999999999999,
+    "moment_Nmm": 696.5396095615214,
+    "z_mm3": 232.78596736389713,
+    "stress_MPa": 2.9921889942475457,
+    "allow_MPa": 30.0,
+    "margin": 10.026104653708275,
+    "needed": true,
+    "note": "  (below 3x; not part of this change)"
+   },
+   {
+    "part": "13 drive pin, printed with the driver",
+    "case": "drum jammed, pin at its entry (-68 deg from mid-index); worst section: dia 8.2 at the root of the collar, printed upright",
+    "force_N": 47.47817901717091,
+    "arm_mm": 3.3999999999999986,
+    "moment_Nmm": 161.42580865838102,
+    "z_mm3": 54.13042681951551,
+    "stress_MPa": 2.982163972152212,
+    "allow_MPa": 30.0,
+    "margin": 10.059809011222532,
+    "needed": false,
+    "note": "  (below 3x: printed upright with the driver, as asked)"
+   },
+   {
+    "part": "15 drum stub axle (split section)",
+    "case": "drum jammed: the stub's share, plus its share of the drum's weight (0.64 N)",
+    "force_N": 9.226634258222958,
+    "arm_mm": 4.400000000000006,
+    "moment_Nmm": 40.59719073618107,
+    "z_mm3": 10.536272801435794,
+    "stress_MPa": 3.8530884214243986,
+    "allow_MPa": 55.0,
+    "margin": 14.274263651511989,
+    "needed": true,
+    "note": "  (below 3x; not part of this change)"
+   },
+   {
+    "part": "02 front rocker hub (printed upright)",
+    "case": "carriage jammed: the rocker's load",
+    "force_N": 112.40434774141433,
+    "arm_mm": 18.199999999999996,
+    "moment_Nmm": 2045.7591288937404,
+    "z_mm3": 909.196548902971,
+    "stress_MPa": 2.250073574698602,
+    "allow_MPa": 30.0,
+    "margin": 13.332897349376012,
+    "needed": true,
+    "note": "  (below 3x; not part of this change)"
+   },
+   {
+    "part": "03 rear rocker hub (printed upright)",
+    "case": "carriage jammed: all of the force at A",
+    "force_N": 34.95076401529618,
+    "arm_mm": 4.400000000000006,
+    "moment_Nmm": 153.78336166730338,
+    "z_mm3": 269.3915700453248,
+    "stress_MPa": 0.5708543947437907,
+    "allow_MPa": 30.0,
+    "margin": 52.55280554240896,
+    "needed": true,
+    "note": "  (below 3x; not part of this change)"
+   },
+   {
+    "part": "13 knob, at its root on the handle arm",
+    "case": "10 N across the knob at its outer end (printed upright: bends across its layers)",
+    "force_N": 10.0,
+    "arm_mm": 35.0,
+    "moment_Nmm": 350.0,
+    "z_mm3": 215.68997062302424,
+    "stress_MPa": 1.622699465297431,
+    "allow_MPa": 30.0,
+    "margin": 18.48771176768779,
+    "needed": true,
+    "note": "  (below 3x; not part of this change)"
+   },
+   {
+    "part": "11 crank hub at the front post, bent by the knob",
+    "case": "10 N across the knob at its outer end, 55.8 mm in front of the post",
+    "force_N": 10.0,
+    "arm_mm": 55.8,
+    "moment_Nmm": 558.0,
+    "z_mm3": 269.3915700453248,
+    "stress_MPa": 2.0713343030968536,
+    "allow_MPa": 30.0,
+    "margin": 14.4834177443723,
+    "needed": true,
+    "note": "  (below 3x; not part of this change)"
+   },
+   {
+    "part": "17 crank pin at C (split, as the snap pin)",
+    "case": "carriage jammed: coupler force",
+    "force_N": 78.23681942455053,
+    "arm_mm": 3.7,
+    "moment_Nmm": 289.47623187083695,
+    "z_mm3": 10.587581039726984,
+    "stress_MPa": 27.341111325113552,
+    "allow_MPa": 55.0,
+    "margin": 2.011622693240015,
+    "needed": false,
+    "note": "  (below 3x; not part of this change)"
+   },
+   {
+    "part": "17 crank pin at C, jam away from the toggles",
+    "case": "carriage jammed, crank arm >= 4 mm",
+    "force_N": 35.4550253984634,
+    "arm_mm": 3.7,
+    "moment_Nmm": 131.1835939743146,
+    "z_mm3": 10.587581039726984,
+    "stress_MPa": 12.390327260030809,
+    "allow_MPa": 55.0,
+    "margin": 4.438946514142617,
+    "needed": false,
+    "note": "  (below 3x; not part of this change)"
+   }
+  ]
+ },
+ "handle_clearance": {
+  "mm": 2.0,
+  "crank": 102,
+  "target": "geneva_wheel",
+  "handle_y": [
+   14.2,
+   14.4
+  ],
+  "over_front_view": true,
+  "passes_over_wheel": [
+   102,
+   286,
+   185
+  ]
+ },
+ "torque_path": {
+  "path": [
+   {
+    "ccw": 0.4187255859375001,
+    "cw": 0.4187255859375001,
+    "band": [
+     4.450011235940871,
+     7.000000000000001
+    ],
+    "depth": 2.5499887640591297,
+    "touching": false,
+    "label": "10 wheel's lugs between 08 the drum plate's ribs",
+    "y": 56.8,
+    "ok": true
+   },
+   {
+    "ccw": 0.52958984375,
+    "cw": 0.52958984375,
+    "band": [
+     39.77499999999999,
+     42.885964348657026
+    ],
+    "depth": 3.110964348657035,
+    "touching": false,
+    "label": "08 drum plate's spigot in 07 the shell (unchanged)",
+    "y": 64.3,
+    "ok": true
+   }
+  ],
+  "total": [
+   0.9483154296875,
+   0.9483154296875
+  ],
+  "proof": [
+   {
+    "ccw": 0.7087890625,
+    "cw": 0.7087890625,
+    "band": [
+     4.450000000000004,
+     5.9989999373617975
+    ],
+    "depth": 1.5489999373617938,
+    "touching": false,
+    "label": "11 crank arm's D key in 13 the driver (drives the printed handle)",
+    "locks": true,
+    "as_expected": true
+   },
+   {
+    "ccw": 14.999999999999963,
+    "cw": 14.999999999999963,
+    "band": [
+     6.999999999999999,
+     6.999667107732633
+    ],
+    "depth": -0.00033289226736599176,
+    "touching": false,
+    "label": "the old octagon key in its socket (the drum slipped on it)",
+    "locks": false,
+    "as_expected": true
+   }
+  ],
+  "ok": true
+ },
+ "drive_strength": {
+  "entry": {
+   "torque_Nmm": 2092.318420723349,
+   "force_N": 94.48510273634706,
+   "engage_mm": 2.0,
+   "hub": 3.854070382116585,
+   "lugs": 2.622904502924614,
+   "ribs": 2.135810330211188,
+   "bearing": 3.055032129282762
+  },
+  "mid": {
+   "torque_Nmm": 419.4127417357158,
+   "force_N": 18.939878175011224,
+   "engage_mm": 2.0,
+   "hub": 19.226746478646877,
+   "lugs": 13.084846646660786,
+   "ribs": 10.654886827181814,
+   "bearing": 15.240595632709336
+  },
+  "mid_back": {
+   "torque_Nmm": 419.4127417357158,
+   "force_N": 18.939878175011224,
+   "engage_mm": 1.7,
+   "hub": 19.226746478646877,
+   "lugs": 12.82603101565465,
+   "ribs": 10.654886827181814,
+   "bearing": 12.954506287802934
+  },
+  "entry_back": {
+   "torque_Nmm": 2092.318420723349,
+   "force_N": 94.48510273634706,
+   "engage_mm": 1.7,
+   "hub": 3.854070382116585,
+   "lugs": 2.5710239801852417,
+   "ribs": 2.135810330211188,
+   "bearing": 2.596777309890348
+  },
+  "entry_at_deg": -67.5,
+  "arm_mm": 5.5361066457264485,
+  "ok": true
+ },
+ "plate_reach": {
+  "new": {
+   "drum_gap": 0.4999998525698288,
+   "platform_gap": 2.5400021006498923,
+   "at_drum": 194.55,
+   "at_platform": 14.3,
+   "drum_rests": true,
+   "ok": true
+  },
+  "old": {
+   "drum_gap": 5.722039300015361,
+   "platform_gap": 2.5445346549347576,
+   "at_drum": 194.55,
+   "at_platform": 14.3,
+   "drum_rests": true,
+   "ok": false
+  }
+ },
+ "finger_clearance": {
+  "new": {
+   "handle_low_z": 4.400038155963006,
+   "table_z": -25.6,
+   "gap": 30.000038155963008,
+   "at_crank": 14,
+   "ok": true
+  },
+  "old": {
+   "handle_low_z": 2.2015643293869065,
+   "table_z": 0,
+   "gap": 2.2015643293869065,
+   "at_crank": 14,
+   "ok": false
+  }
+ },
+ "plate_play": {
+  "drum": {
+   "direct": 0.75,
+   "rocker": 1.4065231899050914,
+   "total": 2.1565231899050916,
+   "touches": true
+  },
+  "platform": {
+   "direct": 0.75,
+   "rocker": 1.3951774278957396,
+   "total": 2.1451774278957396,
+   "touches": false
+  }
+ },
+ "scale_audit": {
+  "rows": [
+   {
+    "name": "BAR_END",
+    "old": [
+     10.125
+    ],
+    "new": [
+     31.194078747461177
+    ],
+    "kind": "fix 1: the plate reaches the drum face",
+    "ok": true
+   },
+   {
+    "name": "BAR_SLOT",
+    "old": [
+     -23.565447239479486,
+     -8.906203467565865
+    ],
+    "new": [
+     -46.53089447895897,
+     -18.412406935131727
+    ],
+    "kind": "rod P travel (scaled) + SLOT_MARGIN",
+    "ok": true
+   },
+   {
+    "name": "BAR_T",
+    "old": [
+     3.0
+    ],
+    "new": [
+     6.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "BAR_TAIL",
+    "old": [
+     -28.1
+    ],
+    "new": [
+     -56.2
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "BAR_W",
+    "old": [
+     7.5
+    ],
+    "new": [
+     15.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "CATCH_T",
+    "old": [
+     1.5
+    ],
+    "new": [
+     3.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "DRIVE_BORE",
+    "old": [
+     7.2
+    ],
+    "new": [
+     14.2
+    ],
+    "kind": "scaled hub + 2 x SLIDE",
+    "ok": true
+   },
+   {
+    "name": "DRIVE_LUG_L",
+    "old": [
+     1.0
+    ],
+    "new": [
+     2.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "DRIVE_N",
+    "old": [
+     4.0
+    ],
+    "new": [
+     4.0
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "DRIVE_NOTCH_FRONT",
+    "old": [
+     0.1
+    ],
+    "new": [
+     0.1
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "DRIVE_NOTCH_W",
+    "old": [
+     1.5
+    ],
+    "new": [
+     2.9
+    ],
+    "kind": "scaled rib + 2 x DRIVE_SLIDE",
+    "ok": true
+   },
+   {
+    "name": "DRIVE_PIN_HOLE",
+    "old": [
+     4.1
+    ],
+    "new": [
+     8.1
+    ],
+    "kind": "scaled pin + LOCATE",
+    "ok": true
+   },
+   {
+    "name": "DRIVE_PIN_TIP",
+    "old": [
+     7.300000000000001
+    ],
+    "new": [
+     14.2
+    ],
+    "kind": "Y stack",
+    "ok": true
+   },
+   {
+    "name": "DRIVE_RIB_TIP",
+    "old": [
+     2.45
+    ],
+    "new": [
+     4.45
+    ],
+    "kind": "scaled hole + 0.2 clearance",
+    "ok": true
+   },
+   {
+    "name": "DRIVE_RIB_W",
+    "old": [
+     1.4
+    ],
+    "new": [
+     2.8
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "DRIVE_SLIDE",
+    "old": [
+     0.05
+    ],
+    "new": [
+     0.05
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "DRUM_AF",
+    "old": [
+     42.975
+    ],
+    "new": [
+     85.95
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "DRUM_APO",
+    "old": [
+     21.4875
+    ],
+    "new": [
+     42.975
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "DRUM_CORNER_R",
+    "old": [
+     23.25790240378282
+    ],
+    "new": [
+     46.51580480756564
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "DRUM_FLOOR",
+    "old": [
+     1.6
+    ],
+    "new": [
+     3.2
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "DRUM_PLATE_T",
+    "old": [
+     2.0
+    ],
+    "new": [
+     4.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "DRUM_SHELL_Y0",
+    "old": [
+     31.299999999999997
+    ],
+    "new": [
+     59.8
+    ],
+    "kind": "Y stack",
+    "ok": true
+   },
+   {
+    "name": "DRUM_WALL",
+    "old": [
+     1.6
+    ],
+    "new": [
+     3.2
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "DRUM_Y0",
+    "old": [
+     29.299999999999997
+    ],
+    "new": [
+     55.8
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "DRV_BASE_R",
+    "old": [
+     13.5
+    ],
+    "new": [
+     27.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "DRV_SOCKET_SLIDE",
+    "old": [
+     0.05
+    ],
+    "new": [
+     0.05
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "D_KEY_FLAT",
+    "old": [
+     2.2
+    ],
+    "new": [
+     4.4
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "D_KEY_R",
+    "old": [
+     3.0
+    ],
+    "new": [
+     6.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "END_PLAY",
+    "old": [
+     0.3
+    ],
+    "new": [
+     0.3
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "FLAT_DEPTH",
+    "old": [
+     0.3
+    ],
+    "new": [
+     0.6
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "GAP",
+    "old": [
+     0.4
+    ],
+    "new": [
+     0.4
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "GEN_A",
+    "old": [
+     9.126999861907391
+    ],
+    "new": [
+     18.253999723814783
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "GEN_C",
+    "old": [
+     23.85
+    ],
+    "new": [
+     47.7
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "GEN_LOCK_ARC_R",
+    "old": [
+     5.676999861907391
+    ],
+    "new": [
+     11.603999723814782
+    ],
+    "kind": "scaled, less the slot's RUN",
+    "ok": true
+   },
+   {
+    "name": "GEN_N",
+    "old": [
+     8.0
+    ],
+    "new": [
+     8.0
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "GEN_OUTER_R",
+    "old": [
+     22.275000000000002
+    ],
+    "new": [
+     44.550000000000004
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "GEN_PHASE",
+    "old": [
+     76.0
+    ],
+    "new": [
+     76.0
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "GEN_PIN_D",
+    "old": [
+     4.0
+    ],
+    "new": [
+     8.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "GEN_R",
+    "old": [
+     22.03452685039419
+    ],
+    "new": [
+     44.06905370078838
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "GEN_SLOT_END",
+    "old": [
+     12.1
+    ],
+    "new": [
+     24.82600027618522
+    ],
+    "kind": "scaled pin path - 0.62 clearance",
+    "ok": true
+   },
+   {
+    "name": "GEN_SLOT_W",
+    "old": [
+     4.5
+    ],
+    "new": [
+     8.5
+    ],
+    "kind": "scaled pin + 2 x RUN",
+    "ok": true
+   },
+   {
+    "name": "HANDLE_GAP",
+    "old": [
+     2.0
+    ],
+    "new": [
+     2.0
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "HOLE_HUB",
+    "old": [
+     7.5
+    ],
+    "new": [
+     14.5
+    ],
+    "kind": "scaled hub + 2 x RUN",
+    "ok": true
+   },
+   {
+    "name": "HOLE_PIN",
+    "old": [
+     4.5
+    ],
+    "new": [
+     8.5
+    ],
+    "kind": "scaled pin + 2 x RUN",
+    "ok": true
+   },
+   {
+    "name": "HOLE_ROCK",
+    "old": [
+     11.0
+    ],
+    "new": [
+     21.5
+    ],
+    "kind": "scaled hub + 2 x RUN",
+    "ok": true
+   },
+   {
+    "name": "HUB_D",
+    "old": [
+     7.0
+    ],
+    "new": [
+     14.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "INDEX_HALF",
+    "old": [
+     67.5
+    ],
+    "new": [
+     67.5
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "KEY_APO",
+    "old": [
+     3.45
+    ],
+    "new": [
+     6.9
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "KNOB_D",
+    "old": [
+     6.5
+    ],
+    "new": [
+     13.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "KNOB_L",
+    "old": [
+     5.0
+    ],
+    "new": [
+     35.0
+    ],
+    "kind": "the knob made longer to grab (sized for a hand, not scaled)",
+    "ok": true
+   },
+   {
+    "name": "KNOB_R_POS",
+    "old": [
+     13.0
+    ],
+    "new": [
+     26.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "LOCATE",
+    "old": [
+     0.1
+    ],
+    "new": [
+     0.1
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "LOCK_DISC_R",
+    "old": [
+     5.376999861907391
+    ],
+    "new": [
+     11.303999723814782
+    ],
+    "kind": "locking arc - 0.3 clearance",
+    "ok": true
+   },
+   {
+    "name": "L_COUPLER",
+    "old": [
+     35.865
+    ],
+    "new": [
+     71.73
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "M",
+    "old": [
+     22.95,
+     19.35
+    ],
+    "new": [
+     45.9,
+     38.7
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "MIN_CLEAR",
+    "old": [
+     0.5
+    ],
+    "new": [
+     0.5
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "MIN_WALL",
+    "old": [
+     1.2
+    ],
+    "new": [
+     1.2
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "O",
+    "old": [
+     60.300000000000004,
+     18.45
+    ],
+    "new": [
+     120.60000000000001,
+     36.9
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "P",
+    "old": [
+     0.0,
+     42.300000000000004
+    ],
+    "new": [
+     0.0,
+     84.60000000000001
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PIN_BOSS_R",
+    "old": [
+     4.6000000000000005
+    ],
+    "new": [
+     9.0
+    ],
+    "kind": "scaled seat (+ 0.4 clearance) + wall",
+    "ok": true
+   },
+   {
+    "name": "PIN_COLLAR",
+    "old": [
+     4.2,
+     0.2,
+     4.1,
+     0.1
+    ],
+    "new": [
+     8.2,
+     0.2,
+     8.1,
+     0.1
+    ],
+    "kind": "pin + 0.2 / 0.1, lengths fill the 0.4 GAP",
+    "ok": true
+   },
+   {
+    "name": "PIN_D",
+    "old": [
+     4.0
+    ],
+    "new": [
+     8.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PIN_FLAT",
+    "old": [
+     1.75
+    ],
+    "new": [
+     3.5
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PIN_GRIP",
+    "old": [
+     6.3
+    ],
+    "new": [
+     12.3
+    ],
+    "kind": "scaled stack + END_PLAY",
+    "ok": true
+   },
+   {
+    "name": "PIN_HEAD_D",
+    "old": [
+     6.4
+    ],
+    "new": [
+     12.8
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PIN_HEAD_T",
+    "old": [
+     1.2
+    ],
+    "new": [
+     2.4
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PIN_LEAD",
+    "old": [
+     4.6,
+     0.3,
+     4.1,
+     0.3
+    ],
+    "new": [
+     8.7,
+     0.6,
+     7.7,
+     0.6
+    ],
+    "kind": "hole + 0.1 K / - 0.4 K (scales from the hole)",
+    "ok": true
+   },
+   {
+    "name": "PIN_LEN",
+    "old": [
+     8.9
+    ],
+    "new": [
+     17.5
+    ],
+    "kind": "scaled pin + END_PLAY",
+    "ok": true
+   },
+   {
+    "name": "PIN_LIP_D",
+    "old": [
+     5.1
+    ],
+    "new": [
+     9.7
+    ],
+    "kind": "hole + 0.6 K (the catch scales from the hole)",
+    "ok": true
+   },
+   {
+    "name": "PIN_LIP_L",
+    "old": [
+     0.8
+    ],
+    "new": [
+     1.6
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PIN_OUT",
+    "old": [
+     1.7000000000000002
+    ],
+    "new": [
+     3.0999999999999996
+    ],
+    "kind": "scaled pin + END_PLAY",
+    "ok": true
+   },
+   {
+    "name": "PIN_SEAT[A_f]",
+    "old": [
+     27.89999999999999
+    ],
+    "new": [
+     53.0
+    ],
+    "kind": "Y stack",
+    "ok": true
+   },
+   {
+    "name": "PIN_SEAT[A_r]",
+    "old": [
+     58.89999999999999
+    ],
+    "new": [
+     115.0
+    ],
+    "kind": "Y stack",
+    "ok": true
+   },
+   {
+    "name": "PIN_SEAT[C]",
+    "old": [
+     21.099999999999998
+    ],
+    "new": [
+     40.199999999999996
+    ],
+    "kind": "Y stack",
+    "ok": true
+   },
+   {
+    "name": "PIN_SEAT[J]",
+    "old": [
+     24.499999999999996
+    ],
+    "new": [
+     46.599999999999994
+    ],
+    "kind": "Y stack",
+    "ok": true
+   },
+   {
+    "name": "PIN_SEAT_D",
+    "old": [
+     6.800000000000001
+    ],
+    "new": [
+     13.200000000000001
+    ],
+    "kind": "scaled head + 0.4 clearance",
+    "ok": true
+   },
+   {
+    "name": "PIN_SLOT_FROM",
+    "old": [
+     2.0
+    ],
+    "new": [
+     4.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PIN_SLOT_W",
+    "old": [
+     1.2
+    ],
+    "new": [
+     2.4
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PIN_STACK",
+    "old": [
+     6.0
+    ],
+    "new": [
+     12.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PIN_TRAP_R",
+    "old": [
+     13.5
+    ],
+    "new": [
+     27.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PLATE_H",
+    "old": [
+     16.650000000000002
+    ],
+    "new": [
+     33.300000000000004
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PLATE_S",
+    "old": [
+     8.125,
+     10.125
+    ],
+    "new": [
+     27.194078747461177,
+     31.194078747461177
+    ],
+    "kind": "fix 1: the plate reaches the drum face",
+    "ok": true
+   },
+   {
+    "name": "PLATE_T",
+    "old": [
+     2.0
+    ],
+    "new": [
+     4.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "PLAY",
+    "old": [
+     0.3
+    ],
+    "new": [
+     0.3
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "POCKET",
+    "old": [
+     0.15
+    ],
+    "new": [
+     0.15
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "RELIEF_R",
+    "old": [
+     22.775000000000002
+    ],
+    "new": [
+     45.550000000000004
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "ROCK_HUB_D",
+    "old": [
+     10.5
+    ],
+    "new": [
+     21.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "ROCK_J_DEG",
+    "old": [
+     150.0
+    ],
+    "new": [
+     150.0
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "ROCK_SHOULDER_D",
+    "old": [
+     11.5
+    ],
+    "new": [
+     23.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "ROD_P_D",
+    "old": [
+     4.0
+    ],
+    "new": [
+     8.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "ROD_P_FLAT_DEG",
+    "old": [
+     -45.0
+    ],
+    "new": [
+     -45.0
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "ROD_P_GRIP",
+    "old": [
+     47.899999999999984
+    ],
+    "new": [
+     93.10000000000001
+    ],
+    "kind": "Y stack + END_PLAY",
+    "ok": true
+   },
+   {
+    "name": "ROD_P_HEAD",
+    "old": [
+     7.0,
+     1.5
+    ],
+    "new": [
+     14.0,
+     3.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "ROD_P_HOLE",
+    "old": [
+     4.1
+    ],
+    "new": [
+     8.1
+    ],
+    "kind": "scaled rod + LOCATE",
+    "ok": true
+   },
+   {
+    "name": "ROD_P_POCKET",
+    "old": [
+     1.6
+    ],
+    "new": [
+     3.2
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "ROD_P_SLOT",
+    "old": [
+     4.5
+    ],
+    "new": [
+     8.5
+    ],
+    "kind": "scaled rod + 2 x RUN",
+    "ok": true
+   },
+   {
+    "name": "ROD_P_SPLIT",
+    "old": [
+     25.3
+    ],
+    "new": [
+     49.4
+    ],
+    "kind": "Y stack",
+    "ok": true
+   },
+   {
+    "name": "ROD_P_Y0",
+    "old": [
+     64.79999999999998
+    ],
+    "new": [
+     126.00000000000001
+    ],
+    "kind": "Y stack",
+    "ok": true
+   },
+   {
+    "name": "RUN",
+    "old": [
+     0.25
+    ],
+    "new": [
+     0.25
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "R_CRANK",
+    "old": [
+     10.170000000000002
+    ],
+    "new": [
+     20.340000000000003
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "R_ROCK_A",
+    "old": [
+     22.95
+    ],
+    "new": [
+     45.9
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "R_ROCK_J",
+    "old": [
+     14.4
+    ],
+    "new": [
+     28.8
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "SLIDE",
+    "old": [
+     0.1
+    ],
+    "new": [
+     0.1
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "SLOT_MARGIN",
+    "old": [
+     0.6
+    ],
+    "new": [
+     0.6
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "SPIGOT",
+    "old": [
+     0.15
+    ],
+    "new": [
+     0.15
+    ],
+    "kind": "unchanged",
+    "ok": true
+   },
+   {
+    "name": "SPIGOT_L",
+    "old": [
+     3.0
+    ],
+    "new": [
+     6.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "SPIGOT_RING",
+    "old": [
+     2.0
+    ],
+    "new": [
+     4.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "STUB_D",
+    "old": [
+     4.0
+    ],
+    "new": [
+     8.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "STUB_GRIP",
+    "old": [
+     7.600000000000004
+    ],
+    "new": [
+     14.500000000000018
+    ],
+    "kind": "Y stack + END_PLAY",
+    "ok": true
+   },
+   {
+    "name": "STUB_HEAD",
+    "old": [
+     6.0,
+     1.2
+    ],
+    "new": [
+     12.0,
+     2.4
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "STUB_HOLE",
+    "old": [
+     4.1
+    ],
+    "new": [
+     8.1
+    ],
+    "kind": "scaled pin + LOCATE",
+    "ok": true
+   },
+   {
+    "name": "STUB_HUB",
+    "old": [
+     2.4
+    ],
+    "new": [
+     4.8
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "STUB_POCKET",
+    "old": [
+     1.3
+    ],
+    "new": [
+     2.6
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "STUB_RUN",
+    "old": [
+     4.5
+    ],
+    "new": [
+     8.5
+    ],
+    "kind": "scaled pin + 2 x RUN",
+    "ok": true
+   },
+   {
+    "name": "STUB_Y0",
+    "old": [
+     64.8
+    ],
+    "new": [
+     126.00000000000003
+    ],
+    "kind": "Y stack",
+    "ok": true
+   },
+   {
+    "name": "T[bar]",
+    "old": [
+     3.0
+    ],
+    "new": [
+     6.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "T[coupler]",
+    "old": [
+     3.0
+    ],
+    "new": [
+     6.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "T[crank]",
+    "old": [
+     4.0
+    ],
+    "new": [
+     8.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "T[drv_base]",
+    "old": [
+     3.5
+    ],
+    "new": [
+     7.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "T[handle_arm]",
+    "old": [
+     2.5
+    ],
+    "new": [
+     5.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "T[inner]",
+    "old": [
+     19.0
+    ],
+    "new": [
+     38.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "T[knob]",
+    "old": [
+     5.5
+    ],
+    "new": [
+     11.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "T[post_f]",
+    "old": [
+     3.6
+    ],
+    "new": [
+     7.2
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "T[post_r]",
+    "old": [
+     4.2
+    ],
+    "new": [
+     8.4
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "T[rocker_f]",
+    "old": [
+     3.0
+    ],
+    "new": [
+     6.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "T[rocker_r]",
+    "old": [
+     4.0
+    ],
+    "new": [
+     8.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "T[wheel]",
+    "old": [
+     3.0
+    ],
+    "new": [
+     6.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "W",
+    "old": [
+     60.300000000000004,
+     42.300000000000004
+    ],
+    "new": [
+     120.60000000000001,
+     84.60000000000001
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "WALL_S0",
+    "old": [
+     4.7250000000000005
+    ],
+    "new": [
+     9.450000000000001
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "WALL_T",
+    "old": [
+     2.0
+    ],
+    "new": [
+     4.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "WHEEL_PIN_D",
+    "old": [
+     4.0
+    ],
+    "new": [
+     8.0
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "WHEEL_PIN_GRIP",
+    "old": [
+     24.7
+    ],
+    "new": [
+     46.699999999999996
+    ],
+    "kind": "Y stack + END_PLAY",
+    "ok": true
+   },
+   {
+    "name": "WHEEL_PIN_HEAD",
+    "old": [
+     6.4,
+     1.4
+    ],
+    "new": [
+     12.8,
+     2.8
+    ],
+    "kind": "K x",
+    "ok": true
+   },
+   {
+    "name": "WHEEL_PIN_HOLE",
+    "old": [
+     4.5
+    ],
+    "new": [
+     8.5
+    ],
+    "kind": "scaled pin + 2 x RUN",
+    "ok": true
+   },
+   {
+    "name": "WHEEL_PIN_Y0",
+    "old": [
+     7.0
+    ],
+    "new": [
+     13.599999999999998
+    ],
+    "kind": "Y stack",
+    "ok": true
+   },
+   {
+    "name": "Y[bar_f]",
+    "old": [
+     30.899999999999995,
+     33.89999999999999
+    ],
+    "new": [
+     58.99999999999999,
+     65.0
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[bar_r]",
+    "old": [
+     52.89999999999999,
+     55.89999999999999
+    ],
+    "new": [
+     103.0,
+     109.0
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[coupler]",
+    "old": [
+     24.099999999999998,
+     27.099999999999998
+    ],
+    "new": [
+     46.199999999999996,
+     52.199999999999996
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[crank]",
+    "old": [
+     19.7,
+     23.7
+    ],
+    "new": [
+     37.8,
+     45.8
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[crescent]",
+    "old": [
+     6.4,
+     11.8
+    ],
+    "new": [
+     14.399999999999999,
+     22.799999999999997
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[drum]",
+    "old": [
+     29.299999999999997,
+     60.29999999999999
+    ],
+    "new": [
+     55.8,
+     117.4
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[drv_base]",
+    "old": [
+     11.8,
+     15.3
+    ],
+    "new": [
+     22.799999999999997,
+     29.799999999999997
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[handle_arm]",
+    "old": [
+     3.9000000000000004,
+     6.4
+    ],
+    "new": [
+     9.399999999999999,
+     14.399999999999999
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[inner]",
+    "old": [
+     33.89999999999999,
+     52.89999999999999
+    ],
+    "new": [
+     65.0,
+     103.0
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[knob]",
+    "old": [
+     -1.0999999999999996,
+     3.9000000000000004
+    ],
+    "new": [
+     -25.6,
+     9.399999999999999
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[post_f]",
+    "old": [
+     15.700000000000001,
+     19.3
+    ],
+    "new": [
+     30.199999999999996,
+     37.4
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[post_r]",
+    "old": [
+     60.69999999999999,
+     64.89999999999999
+    ],
+    "new": [
+     117.80000000000001,
+     126.20000000000002
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[rocker_f]",
+    "old": [
+     27.499999999999996,
+     30.499999999999996
+    ],
+    "new": [
+     52.599999999999994,
+     58.599999999999994
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[rocker_r]",
+    "old": [
+     56.29999999999999,
+     60.29999999999999
+    ],
+    "new": [
+     109.4,
+     117.4
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   },
+   {
+    "name": "Y[wheel]",
+    "old": [
+     8.4,
+     11.4
+    ],
+    "new": [
+     16.4,
+     22.4
+    ],
+    "kind": "Y stack: scaled thicknesses + GAPs",
+    "ok": true
+   }
+  ],
+  "bad": [],
+  "sizes": [
+   {
+    "part": "01_base",
+    "old": [
+     99.9,
+     48.800000000000004,
+     49.19999999999999
+    ],
+    "new": [
+     199.8,
+     123.20000000000002,
+     96.00000000000003
+    ],
+    "worst_mm": 25.60000000000001,
+    "ok": true,
+    "why": "fix 1 and 2"
+   },
+   {
+    "part": "02_rocker_front",
+    "old": [
+     17.550000000000008,
+     44.62076581449591,
+     14.799999999999995
+    ],
+    "new": [
+     34.90000000000001,
+     88.84153162899182,
+     28.4
+    ],
+    "worst_mm": 1.1999999999999922,
+    "ok": true,
+    "why": "fits and end play"
+   },
+   {
+    "part": "03_rocker_rear",
+    "old": [
+     16.40000000000001,
+     44.62076581449591,
+     8.600000000000001
+    ],
+    "new": [
+     32.40000000000002,
+     88.84153162899182,
+     16.80000000000001
+    ],
+    "worst_mm": 0.4000000000000057,
+    "ok": true,
+    "why": "fits and end play"
+   },
+   {
+    "part": "04_rod_P",
+    "old": [
+     7.0,
+     7.0,
+     50.799999999999976
+    ],
+    "new": [
+     14.0,
+     14.0,
+     98.89999999999999
+    ],
+    "worst_mm": 2.69999999999996,
+    "ok": true,
+    "why": "fits and end play"
+   },
+   {
+    "part": "05_carriage",
+    "old": [
+     38.225,
+     16.650000000000002,
+     24.999999999999996
+    ],
+    "new": [
+     87.39407874746118,
+     33.300000000000004,
+     50.00000000000001
+    ],
+    "worst_mm": 10.944078747461177,
+    "ok": true,
+    "why": "fix 1 and 2"
+   },
+   {
+    "part": "06_snap_pin",
+    "old": [
+     6.4,
+     6.4,
+     8.900000000000002
+    ],
+    "new": [
+     12.8,
+     12.8,
+     17.500000000000004
+    ],
+    "worst_mm": 0.3000000000000007,
+    "ok": true,
+    "why": "fits and end play"
+   },
+   {
+    "part": "07_drum_shell",
+    "old": [
+     42.97500000000001,
+     42.97500000000001,
+     28.999999999999993
+    ],
+    "new": [
+     85.95000000000002,
+     85.95000000000002,
+     57.60000000000001
+    ],
+    "worst_mm": 0.39999999999997726,
+    "ok": true,
+    "why": "fits and end play"
+   },
+   {
+    "part": "08_drum_front_plate",
+    "old": [
+     42.97500000000001,
+     42.97500000000001,
+     5.0
+    ],
+    "new": [
+     85.95000000000002,
+     85.95000000000002,
+     10.0
+    ],
+    "worst_mm": 0.0,
+    "ok": true,
+    "why": "fits and end play"
+   },
+   {
+    "part": "09_drum_spacer",
+    "old": [
+     10.0,
+     10.0,
+     9.599999999999996
+    ],
+    "new": [
+     20.0,
+     20.0,
+     18.0
+    ],
+    "worst_mm": 1.1999999999999922,
+    "ok": true,
+    "why": "fits and end play"
+   },
+   {
+    "part": "10_geneva_wheel",
+    "old": [
+     44.550000000000004,
+     44.550000000000004,
+     21.9
+    ],
+    "new": [
+     89.10000000000001,
+     89.10000000000001,
+     41.4
+    ],
+    "worst_mm": 2.3999999999999986,
+    "ok": true,
+    "why": "fits and end play"
+   },
+   {
+    "part": "11_crank_arm",
+    "old": [
+     19.770000000000003,
+     10.0,
+     11.399999999999999
+    ],
+    "new": [
+     41.34,
+     24.0,
+     22.0
+    ],
+    "worst_mm": 4.0,
+    "ok": true,
+    "why": "the thrust ring, and fits"
+   },
+   {
+    "part": "12_coupler",
+    "old": [
+     45.065000000000005,
+     9.200000000000001,
+     3.0
+    ],
+    "new": [
+     89.73,
+     18.0,
+     6.0
+    ],
+    "worst_mm": 0.4000000000000057,
+    "ok": true,
+    "why": "fits and end play"
+   },
+   {
+    "part": "13_geneva_driver",
+    "old": [
+     27.0,
+     29.363844441587954,
+     16.4
+    ],
+    "new": [
+     54.0,
+     58.72768888317591,
+     55.599999999999994
+    ],
+    "worst_mm": 22.799999999999997,
+    "ok": true,
+    "why": "the longer knob, and fits"
+   },
+   {
+    "part": "15_stub_axle",
+    "old": [
+     6.0,
+     6.0,
+     10.200000000000006
+    ],
+    "new": [
+     12.0,
+     12.0,
+     19.70000000000002
+    ],
+    "worst_mm": 0.6999999999999922,
+    "ok": true,
+    "why": "fits and end play"
+   },
+   {
+    "part": "16_wheel_pin",
+    "old": [
+     6.4,
+     6.4,
+     27.5
+    ],
+    "new": [
+     12.8,
+     12.8,
+     52.3
+    ],
+    "worst_mm": 2.700000000000003,
+    "ok": true,
+    "why": "fits and end play"
+   },
+   {
+    "part": "T1_coupon_holes",
+    "old": [
+     31.0,
+     49.0,
+     6.0
+    ],
+    "new": [
+     62.0,
+     98.0,
+     12.0
+    ],
+    "worst_mm": 0.0,
+    "ok": true,
+    "why": "test print, re-laid out"
+   },
+   {
+    "part": "T2_coupon_tab",
+    "old": [
+     49.0,
+     52.875,
+     15.6
+    ],
+    "new": [
+     98.0,
+     103.75,
+     31.2
+    ],
+    "worst_mm": 2.0,
+    "ok": true,
+    "why": "test print, re-laid out"
+   },
+   {
+    "part": "T3_coupon_pegs",
+    "old": [
+     48.0,
+     14.0,
+     10.0
+    ],
+    "new": [
+     96.0,
+     28.0,
+     20.0
+    ],
+    "worst_mm": 0.0,
+    "ok": true,
+    "why": "test print, re-laid out"
+   }
+  ],
+  "ok": true
+ },
+ "timing_compare": {
+  "old": {
+   "vert": 14.25,
+   "horz": 192.75,
+   "mu": 42.172321726246025,
+   "pa": [
+    9.506203467565864,
+    22.965447239479484
+   ],
+   "grashof": 2.73415820006192,
+   "window": [
+    306.5,
+    81.5
+   ]
+  },
+  "new": {
+   "vert": 14.25,
+   "horz": 192.75,
+   "mu": 42.172321726246025,
+   "pa": [
+    19.01240693513173,
+    45.93089447895897
+   ],
+   "grashof": 5.46831640012384,
+   "window": [
+    306.5,
+    81.5
+   ]
+  },
+  "ok": true
+ },
+ "print_sizes": [
+  {
+   "part": "01_base",
+   "bed": "upright",
+   "footprint": [
+    199.8,
+    96.00000000000003
+   ],
+   "height": 123.20000000000002,
+   "fits": true
+  },
+  {
+   "part": "02_rocker_front",
+   "bed": "zmax",
+   "footprint": [
+    34.90000000000001,
+    88.84153162899182
+   ],
+   "height": 28.4,
+   "fits": true
+  },
+  {
+   "part": "03_rocker_rear",
+   "bed": "zmin",
+   "footprint": [
+    32.40000000000002,
+    88.84153162899182
+   ],
+   "height": 16.80000000000001,
+   "fits": true
+  },
+  {
+   "part": "04_rod_P",
+   "bed": "upright",
+   "footprint": [
+    14.0,
+    98.89999999999999
+   ],
+   "height": 14.0,
+   "fits": true
+  },
+  {
+   "part": "05_carriage",
+   "bed": "plate",
+   "footprint": [
+    50.00000000000001,
+    33.300000000000004
+   ],
+   "height": 87.39407874746118,
+   "fits": true
+  },
+  {
+   "part": "06_snap_pin",
+   "bed": "upright",
+   "footprint": [
+    12.8,
+    17.500000000000004
+   ],
+   "height": 12.8,
+   "fits": true
+  },
+  {
+   "part": "07_drum_shell",
+   "bed": "zmax",
+   "footprint": [
+    85.95000000000002,
+    85.95000000000002
+   ],
+   "height": 57.60000000000001,
+   "fits": true
+  },
+  {
+   "part": "08_drum_front_plate",
+   "bed": "zmin",
+   "footprint": [
+    85.95000000000002,
+    85.95000000000002
+   ],
+   "height": 10.0,
+   "fits": true
+  },
+  {
+   "part": "09_drum_spacer",
+   "bed": "zmax",
+   "footprint": [
+    20.0,
+    20.0
+   ],
+   "height": 18.0,
+   "fits": true
+  },
+  {
+   "part": "10_geneva_wheel",
+   "bed": "zmin",
+   "footprint": [
+    89.10000000000001,
+    89.10000000000001
+   ],
+   "height": 41.4,
+   "fits": true
+  },
+  {
+   "part": "11_crank_arm",
+   "bed": "zmax",
+   "footprint": [
+    41.34,
+    24.0
+   ],
+   "height": 22.0,
+   "fits": true
+  },
+  {
+   "part": "12_coupler",
+   "bed": "zmax",
+   "footprint": [
+    89.73,
+    18.0
+   ],
+   "height": 6.0,
+   "fits": true
+  },
+  {
+   "part": "13_geneva_driver",
+   "bed": "zmax",
+   "footprint": [
+    54.0,
+    58.72768888317591
+   ],
+   "height": 55.599999999999994,
+   "fits": true
+  },
+  {
+   "part": "15_stub_axle",
+   "bed": "upright",
+   "footprint": [
+    12.0,
+    19.70000000000002
+   ],
+   "height": 12.0,
+   "fits": true
+  },
+  {
+   "part": "16_wheel_pin",
+   "bed": "upright",
+   "footprint": [
+    12.8,
+    52.3
+   ],
+   "height": 12.8,
+   "fits": true
+  },
+  {
+   "part": "17_crank_pin",
+   "bed": "upright",
+   "footprint": [
+    12.8,
+    16.1
+   ],
+   "height": 12.8,
+   "fits": true
+  },
+  {
+   "part": "18_handle_pin",
+   "bed": "upright",
+   "footprint": [
+    6.4,
+    37.49999999999999
+   ],
+   "height": 6.4,
+   "fits": true
+  },
+  {
+   "part": "T1_coupon_holes",
+   "bed": "zmin",
+   "footprint": [
+    62.0,
+    98.0
+   ],
+   "height": 12.0,
+   "fits": true
+  },
+  {
+   "part": "T2_coupon_tab",
+   "bed": "upright",
+   "footprint": [
+    98.0,
+    31.2
+   ],
+   "height": 103.75,
+   "fits": true
+  },
+  {
+   "part": "T3_coupon_pegs",
+   "bed": "zmax",
+   "footprint": [
+    96.0,
+    28.0
+   ],
+   "height": 20.0,
+   "fits": true
+  }
+ ],
+ "crank_float": {
+  "new": {
+   "tied": true,
+   "back": 0.3999999999999986,
+   "forward": 0.19999999999999857,
+   "tilt_deg": 0.5876284162399579,
+   "swing_at_C": 0.20860441294268098,
+   "move_back": 0.6086044129426795,
+   "pin_tip_y": 53.9,
+   "pin_gap": 1.8999999999999986,
+   "left": 1.291395587057319,
+   "wobble_at_C": 1.017208825885359,
+   "how": "handle pin: back 0.20 (handle to post) + 0.20 (pin end play), forward 0.20 (thrust ring to post); tilt until the handle's plate (r 27) and the ring (r 12) meet the post",
+   "ok": true
+  },
+  "old": {
+   "tied": false,
+   "back": 1.5999999999999956,
+   "forward": 0.3999999999999986,
+   "tilt_deg": 7.907162702958458,
+   "swing_at_C": 1.3990703358635745,
+   "move_back": 2.9990703358635704,
+   "pin_tip_y": 28.8,
+   "pin_gap": 0.49999999999999645,
+   "left": -2.499070335863574,
+   "wobble_at_C": 4.798140671727143,
+   "how": "nothing holds it in front: back 0.40 + 0.40 + 0.40 + 0.40 (the gaps behind it), forward 0.40; tilt 0.50 across the 3.6 mm bearing",
+   "ok": false
+  }
+ },
+ "handle_pin_tension": {
+  "area_mm2": 7.735200000000001,
+  "stress_MPa": 1.2927913951804735,
+  "margin": 42.543600000000005
+ },
+ "axial_play": [
+  {
+   "a": "base",
+   "b": "crank_arm",
+   "gap_mm": 0.2
+  },
+  {
+   "a": "base",
+   "b": "geneva_driver",
+   "gap_mm": 0.2
+  },
+  {
+   "a": "drum_shell",
+   "b": "stub_W",
+   "gap_mm": 0.3
+  },
+  {
+   "a": "base",
+   "b": "rocker_front",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "base",
+   "b": "carriage",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "base",
+   "b": "pin_C",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "base",
+   "b": "drum_spacer",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "base",
+   "b": "geneva_wheel",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "rocker_front",
+   "b": "carriage",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "rocker_front",
+   "b": "coupler",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "crank_arm",
+   "b": "coupler",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "geneva_driver",
+   "b": "geneva_wheel",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "base",
+   "b": "rocker_rear",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "base",
+   "b": "pin_A_rear",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "base",
+   "b": "drum_shell",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "rocker_rear",
+   "b": "carriage",
+   "gap_mm": 0.4
+  },
+  {
+   "a": "coupler",
+   "b": "handle_pin",
+   "gap_mm": 0.5
+  }
+ ],
+ "result": true
+}

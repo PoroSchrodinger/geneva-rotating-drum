@@ -1,0 +1,25 @@
+DrumToleranceFix SolidWorks build  (2026-11-26 21:25, 389 s)
+
+  ok   SolidWorks private memory after the parts: 262 MB
+  ok   19 components placed at crank 195 deg; base fixed at the origin: True
+  ok   39 mates added
+  ok   mate health: 39 mates, 0 with errors
+  ok   straight after adding the mates: crank 195.0 deg, worst 0.0000 mm / 0.0000 deg
+  ok   temporary angle mate (crank) added without over-defining the assembly
+  ok   drive test: 120 crank steps of 3 deg, worst 0.0000 mm / 0.0000 deg; 0 steps with a part out of place
+  ok   temporary angle mates (crank, drum) added without over-defining the assembly
+  ok   interference: none; designed overlaps: none (run in 3 fresh SolidWorks sessions: one session's interference checks pass 6 GB)
+  ok   temporary mates removed; 39 mates remain, 0 with errors
+  ok   after removing the temporary mates: crank 195.0 deg, worst 0.0000 mm / 0.0000 deg
+  ok   swept envelope: X -52.20..167.12 (219.32), Y -25.60..126.20 (151.80), Z -25.60..131.12 (156.72) mm; limit 396 x 246 x 246
+  ok   save DrumToleranceFix.SLDASM
+  ok   reopened assembly, 19/19 components matched
+  ok   close and reopen the assembly
+  ok   after save, close and reopen: crank 195.0 deg, worst 0.0000 mm / 0.0000 deg
+  ok   after moving the crank to 255 deg with an angle mate (mate removed): crank 255.0 deg, worst 0.0000 mm / 0.0000 deg
+  ok   back at crank 195 deg, crank free, saved: crank 195.0 deg, worst 0.0000 mm / 0.0000 deg
+  ok   SolidWorks private memory at the end: 6145 MB
+  ok   lug backlash: check_motion: the plate turns 0.42 deg CCW / 0.42 deg CW on the wheel; SolidWorks: +0.00 deg none, +0.12 deg none, -0.12 deg none, +0.92 deg interference 0.783 mm3, -0.92 deg interference 0.783 mm3
+  ok   still renders (5/5)
+
+21 steps, 0 failed

@@ -1,0 +1,32 @@
+DrumToleranceFix - mate check
+=============================
+
+Every check compares each component's full transform (9 rotation terms and position; for round
+parts, axis direction and position) with where design.py puts it. Tolerance 0.05 mm / 0.1 deg.
+
+PASS  straight after adding the mates
+      crank 195.0 deg, worst 0.0000 mm / 0.0000 deg
+
+PASS  drive test: crank driven one full turn from 195 deg, full check at every step
+      120 crank steps of 3 deg, worst 0.0000 mm / 0.0000 deg; 0 steps with a part out of place
+
+PASS  interference at 87 crank angles (drum at its Geneva angle; 1 deg steps through the pin's entry and exit, the plate at the drum face (185-200) and on the platform (8-20))
+      none; designed overlaps: none (run in 3 fresh SolidWorks sessions: one session's interference checks pass 6 GB)
+
+PASS  after removing the temporary mates
+      crank 195.0 deg, worst 0.0000 mm / 0.0000 deg
+
+PASS  swept envelope of the SolidWorks bodies over a full crank turn
+      X -52.20..167.12 (219.32), Y -25.60..126.20 (151.80), Z -25.60..131.12 (156.72) mm; limit 396 x 246 x 246
+
+PASS  after save, close and reopen
+      crank 195.0 deg, worst 0.0000 mm / 0.0000 deg
+
+PASS  after moving the crank to 255 deg with an angle mate (mate removed)
+      crank 255.0 deg, worst 0.0000 mm / 0.0000 deg
+
+PASS  back at crank 195 deg, crank free, saved
+      crank 195.0 deg, worst 0.0000 mm / 0.0000 deg
+
+PASS  drum plate turned on the wheel (lugs in the ribs): none at its place and 0.3 deg short of the backlash, interference 0.5 deg past it
+      check_motion: the plate turns 0.42 deg CCW / 0.42 deg CW on the wheel; SolidWorks: +0.00 deg none, +0.12 deg none, -0.12 deg none, +0.92 deg interference 0.783 mm3, -0.92 deg interference 0.783 mm3

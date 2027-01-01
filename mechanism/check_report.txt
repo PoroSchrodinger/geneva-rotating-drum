@@ -1,0 +1,268 @@
+DrumToleranceFix - motion and clearance check
+==================================================
+
+RotatingDrumTolerance x 2.0 (planar scale 0.9 of RotatingDrum3); fits not scaled.
+Rules: parts that shouldn't touch >= 0.5 mm apart; running fits 0.25 mm radial and never overlapping; front-to-back gaps >= 0.3 mm (designed 0.4).
+
+Envelope (all positions; handle, pin heads and lips included)
+  X -52.2 .. 167.1  -> 219.3 mm
+  Y -25.6 .. 126.2  -> 151.8 mm
+  Z -25.6 .. 131.1  -> 156.7 mm
+  limit 396 x 246 x 246 (400 x 250 x 250 box, 2 mm margin): OK
+
+The review points, each check proved both ways (RotatingDrumTolerance must fail, this design pass)
+  1 plate reach, RotatingDrumTolerance: plate face to the drum flat 5.72 mm (crank 194.6, drum resting), to the platform 2.54 mm (crank 14.3); wanted 0.5 and 2.54 (+-0.1): FAIL
+  1 plate reach, DrumToleranceFix: plate face to the drum flat 0.50 mm (crank 194.6, drum resting), to the platform 2.54 mm (crank 14.3); wanted 0.5 and 2.54 (+-0.1): PASS
+    how: the carriage reaches 10.94 mm further than K x the old one (BAR_END 20.25 -> 31.19); the platform top is 8.40 mm lower (13.50 -> 5.10)
+    play of the plate along the bar at the drum (worst case, all running clearances one way): 2.16 mm (0.75 at A and M, 1.41 from the rocker turning)
+    play of the plate along the bar at the platform (worst case, all running clearances one way): 2.15 mm (0.75 at A and M, 1.40 from the rocker turning)
+    so in the print the plate can reach the drum face (gap 0.5 < play 2.16): yes.  At the platform the estimate (2.15) is a little under the 2.54 gap the printed RotatingDrumTolerance closes by sagging: the printed links and pins also flex
+  2 finger room under the crank handle, RotatingDrumTolerance: lowest point Z 2.20 (crank 14), table Z 0.00: 2.20 mm; wanted >= 30: FAIL
+  2 finger room under the crank handle, DrumToleranceFix: lowest point Z 4.40 (crank 14), table Z -25.60: 30.00 mm; wanted >= 30: PASS
+    how: the base stands 25.60 mm taller (frames, rails and platform ribs down to Z -25.60)
+  4 the crank arm's float and the C pin's tail, RotatingDrumTolerance (no handle pin): slides back 1.60, tilts 7.9 deg (C swings 1.40): the pin's tail moves back 3.00 of its 0.50 mm to the drum, -2.50 left (>= 0.5 wanted): FAIL; the C end wobbles 4.80 mm front to back
+    nothing holds it in front: back 0.40 + 0.40 + 0.40 + 0.40 (the gaps behind it), forward 0.40; tilt 0.50 across the 3.6 mm bearing
+  4 the crank arm's float and the C pin's tail, DrumToleranceFix: slides back 0.40, tilts 0.6 deg (C swings 0.21): the pin's tail moves back 0.61 of its 1.90 mm to the drum, 1.29 left (>= 0.5 wanted): PASS; the C end wobbles 1.02 mm front to back
+    handle pin: back 0.20 (handle to post) + 0.20 (pin end play), forward 0.20 (thrust ring to post); tilt until the handle's plate (r 27) and the ring (r 12) meet the post
+    handle pin: 10 N pull on the knob is 1.3 MPa across its split shank (7.7 mm2), margin 43x
+  3 scale audit, 150 constants compared with RotatingDrumTolerance: 72 K x, 21 unchanged (fits, clearances, angles), 57 derived (size + fit, Y stack, fix 1); unexplained or wrong: none  OK
+      BAR_END                                    10.125 -> 31.19                    fix 1: the plate reaches the drum face
+      BAR_SLOT                         -23.5654/-8.9062 -> -46.53/-18.41            rod P travel (scaled) + SLOT_MARGIN
+      DRIVE_BORE                                    7.2 -> 14.2                     scaled hub + 2 x SLIDE
+      DRIVE_N                                         4 -> 4                        unchanged
+      DRIVE_NOTCH_FRONT                             0.1 -> 0.1                      unchanged
+      DRIVE_NOTCH_W                                 1.5 -> 2.9                      scaled rib + 2 x DRIVE_SLIDE
+      DRIVE_PIN_HOLE                                4.1 -> 8.1                      scaled pin + LOCATE
+      DRIVE_PIN_TIP                                 7.3 -> 14.2                     Y stack
+      DRIVE_RIB_TIP                                2.45 -> 4.45                     scaled hole + 0.2 clearance
+      DRIVE_SLIDE                                  0.05 -> 0.05                     unchanged
+      DRUM_SHELL_Y0                                31.3 -> 59.8                     Y stack
+      DRUM_Y0                                      29.3 -> 55.8                     Y stack: scaled thicknesses + GAPs
+      DRV_SOCKET_SLIDE                             0.05 -> 0.05                     unchanged
+      END_PLAY                                      0.3 -> 0.3                      unchanged
+      GAP                                           0.4 -> 0.4                      unchanged
+      GEN_LOCK_ARC_R                              5.677 -> 11.6                     scaled, less the slot's RUN
+      GEN_N                                           8 -> 8                        unchanged
+      GEN_PHASE                                      76 -> 76                       unchanged
+      GEN_SLOT_END                                 12.1 -> 24.83                    scaled pin path - 0.62 clearance
+      GEN_SLOT_W                                    4.5 -> 8.5                      scaled pin + 2 x RUN
+      HANDLE_GAP                                      2 -> 2                        unchanged
+      HOLE_HUB                                      7.5 -> 14.5                     scaled hub + 2 x RUN
+      HOLE_PIN                                      4.5 -> 8.5                      scaled pin + 2 x RUN
+      HOLE_ROCK                                      11 -> 21.5                     scaled hub + 2 x RUN
+      INDEX_HALF                                   67.5 -> 67.5                     unchanged
+      KNOB_L                                          5 -> 35                       the knob made longer to grab (sized for a hand, not scaled)
+      LOCATE                                        0.1 -> 0.1                      unchanged
+      LOCK_DISC_R                                 5.377 -> 11.3                     locking arc - 0.3 clearance
+      MIN_CLEAR                                     0.5 -> 0.5                      unchanged
+      MIN_WALL                                      1.2 -> 1.2                      unchanged
+      PIN_BOSS_R                                    4.6 -> 9                        scaled seat (+ 0.4 clearance) + wall
+      PIN_COLLAR                        4.2/0.2/4.1/0.1 -> 8.2/0.2/8.1/0.1          pin + 0.2 / 0.1, lengths fill the 0.4 GAP
+      PIN_GRIP                                      6.3 -> 12.3                     scaled stack + END_PLAY
+      PIN_LEAD                          4.6/0.3/4.1/0.3 -> 8.7/0.6/7.7/0.6          hole + 0.1 K / - 0.4 K (scales from the hole)
+      PIN_LEN                                       8.9 -> 17.5                     scaled pin + END_PLAY
+      PIN_LIP_D                                     5.1 -> 9.7                      hole + 0.6 K (the catch scales from the hole)
+      PIN_OUT                                       1.7 -> 3.1                      scaled pin + END_PLAY
+      PIN_SEAT[A_f]                                27.9 -> 53                       Y stack
+      PIN_SEAT[A_r]                                58.9 -> 115                      Y stack
+      PIN_SEAT[C]                                  21.1 -> 40.2                     Y stack
+      PIN_SEAT[J]                                  24.5 -> 46.6                     Y stack
+      PIN_SEAT_D                                    6.8 -> 13.2                     scaled head + 0.4 clearance
+      PLATE_S                              8.125/10.125 -> 27.19/31.19              fix 1: the plate reaches the drum face
+      PLAY                                          0.3 -> 0.3                      unchanged
+      POCKET                                       0.15 -> 0.15                     unchanged
+      ROCK_J_DEG                                    150 -> 150                      unchanged
+      ROD_P_FLAT_DEG                                -45 -> -45                      unchanged
+      ROD_P_GRIP                                   47.9 -> 93.1                     Y stack + END_PLAY
+      ROD_P_HOLE                                    4.1 -> 8.1                      scaled rod + LOCATE
+      ROD_P_SLOT                                    4.5 -> 8.5                      scaled rod + 2 x RUN
+      ROD_P_SPLIT                                  25.3 -> 49.4                     Y stack
+      ROD_P_Y0                                     64.8 -> 126                      Y stack
+      RUN                                          0.25 -> 0.25                     unchanged
+      SLIDE                                         0.1 -> 0.1                      unchanged
+      SLOT_MARGIN                                   0.6 -> 0.6                      unchanged
+      SPIGOT                                       0.15 -> 0.15                     unchanged
+      STUB_GRIP                                     7.6 -> 14.5                     Y stack + END_PLAY
+      STUB_HOLE                                     4.1 -> 8.1                      scaled pin + LOCATE
+      STUB_RUN                                      4.5 -> 8.5                      scaled pin + 2 x RUN
+      STUB_Y0                                      64.8 -> 126                      Y stack
+      WHEEL_PIN_GRIP                               24.7 -> 46.7                     Y stack + END_PLAY
+      WHEEL_PIN_HOLE                                4.5 -> 8.5                      scaled pin + 2 x RUN
+      WHEEL_PIN_Y0                                    7 -> 13.6                     Y stack
+      Y[bar_f]                                30.9/33.9 -> 59/65                    Y stack: scaled thicknesses + GAPs
+      Y[bar_r]                                52.9/55.9 -> 103/109                  Y stack: scaled thicknesses + GAPs
+      Y[coupler]                              24.1/27.1 -> 46.2/52.2                Y stack: scaled thicknesses + GAPs
+      Y[crank]                                19.7/23.7 -> 37.8/45.8                Y stack: scaled thicknesses + GAPs
+      Y[crescent]                              6.4/11.8 -> 14.4/22.8                Y stack: scaled thicknesses + GAPs
+      Y[drum]                                 29.3/60.3 -> 55.8/117.4               Y stack: scaled thicknesses + GAPs
+      Y[drv_base]                             11.8/15.3 -> 22.8/29.8                Y stack: scaled thicknesses + GAPs
+      Y[handle_arm]                             3.9/6.4 -> 9.4/14.4                 Y stack: scaled thicknesses + GAPs
+      Y[inner]                                33.9/52.9 -> 65/103                   Y stack: scaled thicknesses + GAPs
+      Y[knob]                                  -1.1/3.9 -> -25.6/9.4                Y stack: scaled thicknesses + GAPs
+      Y[post_f]                               15.7/19.3 -> 30.2/37.4                Y stack: scaled thicknesses + GAPs
+      Y[post_r]                               60.7/64.9 -> 117.8/126.2              Y stack: scaled thicknesses + GAPs
+      Y[rocker_f]                             27.5/30.5 -> 52.6/58.6                Y stack: scaled thicknesses + GAPs
+      Y[rocker_r]                             56.3/60.3 -> 109.4/117.4              Y stack: scaled thicknesses + GAPs
+      Y[wheel]                                 8.4/11.4 -> 16.4/22.4                Y stack: scaled thicknesses + GAPs
+    part sizes (bounding box of the bosses, mm) against K x the old ones:
+      01_base                 199.8 x  123.2 x   96.0  off K x by 25.60 (fix 1 and 2)  OK
+      02_rocker_front          34.9 x   88.8 x   28.4  off K x by  1.20 (fits and end play)  OK
+      03_rocker_rear           32.4 x   88.8 x   16.8  off K x by  0.40 (fits and end play)  OK
+      04_rod_P                 14.0 x   14.0 x   98.9  off K x by  2.70 (fits and end play)  OK
+      05_carriage              87.4 x   33.3 x   50.0  off K x by 10.94 (fix 1 and 2)  OK
+      06_snap_pin              12.8 x   12.8 x   17.5  off K x by  0.30 (fits and end play)  OK
+      07_drum_shell            86.0 x   86.0 x   57.6  off K x by  0.40 (fits and end play)  OK
+      08_drum_front_plate      86.0 x   86.0 x   10.0  off K x by  0.00 (fits and end play)  OK
+      09_drum_spacer           20.0 x   20.0 x   18.0  off K x by  1.20 (fits and end play)  OK
+      10_geneva_wheel          89.1 x   89.1 x   41.4  off K x by  2.40 (fits and end play)  OK
+      11_crank_arm             41.3 x   24.0 x   22.0  off K x by  4.00 (the thrust ring, and fits)  OK
+      12_coupler               89.7 x   18.0 x    6.0  off K x by  0.40 (fits and end play)  OK
+      13_geneva_driver         54.0 x   58.7 x   55.6  off K x by 22.80 (the longer knob, and fits)  OK
+      15_stub_axle             12.0 x   12.0 x   19.7  off K x by  0.70 (fits and end play)  OK
+      16_wheel_pin             12.8 x   12.8 x   52.3  off K x by  2.70 (fits and end play)  OK
+      T1_coupon_holes          62.0 x   98.0 x   12.0  off K x by  0.00 (test print, re-laid out)  OK
+      T2_coupon_tab            98.0 x  103.8 x   31.2  off K x by  2.00 (test print, re-laid out)  OK
+      T3_coupon_pegs           96.0 x   28.0 x   20.0  off K x by  0.00 (test print, re-laid out)  OK
+  timing and kinematics against RotatingDrumTolerance: vertical at crank 14.2 / 14.2, horizontal 192.8 / 192.8, transmission angle 42.17 / 42.17 deg, index 306.5..81.5 / 306.5..81.5; Grashof margin 2.73 -> 5.47, rod P travel 9.51..22.97 -> 19.01..45.93 (K x): OK
+  print bed 220 x 220 x 250: every part standing on its print face
+      01_base                upright   199.8 x   96.0,  123.2 high  fits
+      02_rocker_front        zmax       34.9 x   88.8,   28.4 high  fits
+      03_rocker_rear         zmin       32.4 x   88.8,   16.8 high  fits
+      04_rod_P               upright    14.0 x   98.9,   14.0 high  fits
+      05_carriage            plate      50.0 x   33.3,   87.4 high  fits
+      06_snap_pin            upright    12.8 x   17.5,   12.8 high  fits
+      07_drum_shell          zmax       86.0 x   86.0,   57.6 high  fits
+      08_drum_front_plate    zmin       86.0 x   86.0,   10.0 high  fits
+      09_drum_spacer         zmax       20.0 x   20.0,   18.0 high  fits
+      10_geneva_wheel        zmin       89.1 x   89.1,   41.4 high  fits
+      11_crank_arm           zmax       41.3 x   24.0,   22.0 high  fits
+      12_coupler             zmax       89.7 x   18.0,    6.0 high  fits
+      13_geneva_driver       zmax       54.0 x   58.7,   55.6 high  fits
+      15_stub_axle           upright    12.0 x   19.7,   12.0 high  fits
+      16_wheel_pin           upright    12.8 x   52.3,   12.8 high  fits
+      17_crank_pin           upright    12.8 x   16.1,   12.8 high  fits
+      18_handle_pin          upright     6.4 x   37.5,    6.4 high  fits
+      T1_coupon_holes        zmin       62.0 x   98.0,   12.0 high  fits
+      T2_coupon_tab          upright    98.0 x   31.2,  103.8 high  fits
+      T3_coupon_pegs         zmax       96.0 x   28.0,   20.0 high  fits
+
+Linkage (crank -> coupler -> rocker -> slotted carriage)
+  links: ground O-M 74.72, crank 20.34, coupler 71.73, rocker M-J 28.80
+  Grashof margin (p+q)-(s+l): 5.47 mm, crank shortest: True  -> crank-rocker OK
+  min transmission angle: 42.2 deg (at crank 358.5)
+  carriage swing: 90.0 deg  (vertical -90.0, horizontal -0.0)
+  rod P travel along the bar: 19.01 .. 45.93 mm; slot arc centres 18.41 .. 46.53; margin 0.60 mm
+
+Timing (crank angle = coupler pin, CCW from +X)
+  drum indexes for crank 306.5 .. 81.5 deg (135 deg), rests for 225 deg
+  carriage vertical (plate on platform) at crank 14.2: during index - OK
+  carriage horizontal (plate at drum) at crank 192.8: during rest - OK
+  plate clearance to the drum's swept circle while the drum turns: 55.1 mm
+  plate face to drum flat at rest: 0.50 mm
+  plate above platform (carriage vertical): 2.54 mm
+  Geneva pin to slot bottom at mid-index: 0.62 mm
+  Geneva locking arcs clear of the slot sides by: 2.40 mm
+
+Part clearances over a full crank turn (84 pairs share a Y layer; 1 deg steps for the Geneva parts, 2 deg for the rest)
+  overlaps: 0;  parts closer than 0.5 mm that shouldn't touch: 0
+     0.50 mm  carriage / drum_shell  (crank 194, Y 59.8..65.0)  
+     0.50 mm  carriage / drum_front_plate  (crank 194, Y 59.0..59.8)  
+     1.96 mm  base / coupler  (crank 270, Y 46.2..46.6)  
+     2.18 mm  rocker_front / coupler  (crank 178, Y 46.2..46.6)  
+     2.54 mm  base / carriage  (crank 14, Y 65.5..69.0)  
+  all other pairs: >= 3.0 mm at every angle
+
+Running fits (designed 0.25 mm radial; must never overlap)
+     0.23 mm  geneva_driver / geneva_wheel  (closest at crank 10)  
+     0.24 mm  rod_P / carriage  (closest at crank 120)  
+     0.24 mm  drum_shell / stub_W  (closest at crank 332)  
+     0.25 mm  drum_spacer / geneva_wheel  (closest at crank 327)  
+     0.25 mm  base / crank_arm  (closest at crank 36)  
+     0.25 mm  base / rocker_front  (closest at crank 328)  
+     0.25 mm  base / rocker_rear  (closest at crank 330)  
+     0.25 mm  base / geneva_wheel  (closest at crank 33)  
+
+Front-to-back gaps between neighbouring layers that overlap in the front view (minimum 0.3 mm)
+  below minimum: 0
+   0.20 mm  base / crank_arm  (designed thrust face, 0.2 wanted)
+   0.20 mm  base / geneva_driver  (designed thrust face, 0.2 wanted)
+   0.30 mm  drum_shell / stub_W  
+   0.40 mm  base / rocker_front  
+   0.40 mm  base / carriage  
+   0.40 mm  base / pin_C  
+   0.40 mm  base / drum_spacer  
+   0.40 mm  base / geneva_wheel  
+   0.40 mm  rocker_front / carriage  
+   0.40 mm  rocker_front / coupler  
+   0.40 mm  crank_arm / coupler  
+   0.40 mm  geneva_driver / geneva_wheel  
+   0.40 mm  base / rocker_rear  
+   0.40 mm  base / pin_A_rear  
+   0.40 mm  base / drum_shell  
+   0.40 mm  rocker_rear / carriage  
+   0.50 mm  coupler / handle_pin  
+
+Crank handle (arm and knob) vs the Geneva wheel and its pin head (wanted >= 1.5 mm)
+  closest 2.00 mm: handle layer Y 14.2..14.4 to the geneva wheel at crank 102 deg (front to back, passing over it)  OK
+  the handle passes over the wheel's face for crank 102..286 deg (185 of 360 deg)
+
+Wheel to drum drive: every joint must lock within 2.0 deg each way with >= 1.0 mm of radial depth (each section turned inside the other)
+  10 wheel's lugs between 08 the drum plate's ribs (Y 56.8): turns 0.42 / 0.42 deg (CCW / CW) before it locks, depth 2.55 mm (r 4.45..7.00)  OK
+  08 drum plate's spigot in 07 the shell (unchanged) (Y 64.3): turns 0.53 / 0.53 deg (CCW / CW) before it locks, depth 3.11 mm (r 39.77..42.89)  OK
+  the drum on the wheel: 0.95 / 0.95 deg each way  OK
+  proof that the test tells a key that locks from one that doesn't:
+    11 crank arm's D key in 13 the driver (drives the printed handle): turns 0.71 / 0.71 deg (CCW / CW) before it locks, depth 1.55 mm -> locks (as expected)
+    the old octagon key in its socket (the drum slipped on it): turns 15.00 / 15.00 deg (CCW / CW) before it locks, depth -0.00 mm -> does NOT lock (as expected)
+  strength, 10 N at the knob and the drum jammed (torque on the wheel = Geneva pin force x its radius from W); margins:
+                                          torque  hub tube   lugs   ribs bearing
+    pin entering a slot (-67.5 deg)      2092 N mm     3.85x  2.62x  2.14x   3.06x
+    mid-index                             419 N mm    19.23x 13.08x 10.65x  15.24x
+    mid-index, wanted 3x: OK; at the slot entry the 14 mm hub itself is 3.85x (the base's 14.5 bearing sets it), the lugs and ribs 2.14x = 0.55 of it (at least 0.5 wanted): OK
+    with the drum 0.3 back on the wheel pin's end play (lugs 1.7 mm in): mid-index lugs 12.83x, bearing 12.95x; slot entry 2.57x, 2.60x
+
+Thinnest wall in each printed part (minimum 1.2 mm; corners and the crescent's tapering horns are angles, not walls)
+   2.77 mm  01_base
+   2.41 mm  02_rocker_front
+   2.41 mm  03_rocker_rear
+   2.22 mm  04_rod_P
+    inf mm  05_carriage
+   2.22 mm  06_snap_pin
+    inf mm  07_drum_shell
+   2.82 mm  08_drum_front_plate
+   2.77 mm  09_drum_spacer
+   2.46 mm  10_geneva_wheel
+   1.87 mm  11_crank_arm
+   2.41 mm  12_coupler
+   1.61 mm  13_geneva_driver
+   2.13 mm  15_stub_axle
+   2.22 mm  16_wheel_pin
+   2.38 mm  17_crank_pin
+   1.18 mm  18_handle_pin
+    inf mm  T1_coupon_holes
+    inf mm  T2_coupon_tab
+   2.82 mm  T3_coupon_pegs
+
+Strength: 10 N at the knob (260 N mm at the crank), what it drives jammed at its worst position (friction 0.3 limits the force where a toggle or the Geneva pin's entry
+would lock solid). Allowable: 55 MPa along the filaments (pins printed lying down), 30 MPa across the layers (hubs printed upright); wanted 3x on the replacements
+  04 rod P                                   35.2 N x 3.40 mm =  119.6 N mm; Z  44.68 mm3 ->   2.7 MPa, margin 20.5x
+                                           carriage jammed: at most the carriage's force at A, plus its weight (0.22 N)
+  10 wheel hub at the front post (tube)      48.4 N x 14.40 mm =  696.5 N mm; Z 232.79 mm3 ->   3.0 MPa, margin 10.0x
+                                           drum jammed, pin at its entry, plus the wheel's weight and the drum's front share (0.89 N)
+  13 drive pin, printed with the driver      47.5 N x 3.40 mm =  161.4 N mm; Z  54.13 mm3 ->   3.0 MPa, margin 10.1x
+                                           drum jammed, pin at its entry (-68 deg from mid-index); worst section: dia 8.2 at the root of the collar, printed upright
+  15 drum stub axle (split section)           9.2 N x 4.40 mm =   40.6 N mm; Z  10.54 mm3 ->   3.9 MPa, margin 14.3x
+                                           drum jammed: the stub's share, plus its share of the drum's weight (0.64 N)
+  02 front rocker hub (printed upright)     112.4 N x 18.20 mm = 2045.8 N mm; Z 909.20 mm3 ->   2.3 MPa, margin 13.3x
+                                           carriage jammed: the rocker's load
+  03 rear rocker hub (printed upright)       35.0 N x 4.40 mm =  153.8 N mm; Z 269.39 mm3 ->   0.6 MPa, margin 52.6x
+                                           carriage jammed: all of the force at A
+  13 knob, at its root on the handle arm     10.0 N x 35.00 mm =  350.0 N mm; Z 215.69 mm3 ->   1.6 MPa, margin 18.5x
+                                           10 N across the knob at its outer end (printed upright: bends across its layers)
+  11 crank hub at the front post, bent by the knob   10.0 N x 55.80 mm =  558.0 N mm; Z 269.39 mm3 ->   2.1 MPa, margin 14.5x
+                                           10 N across the knob at its outer end, 55.8 mm in front of the post
+  17 crank pin at C (split, as the snap pin)   78.2 N x 3.70 mm =  289.5 N mm; Z  10.59 mm3 ->  27.3 MPa, margin  2.0x  (below 3x; not part of this change)
+                                           carriage jammed: coupler force
+  17 crank pin at C, jam away from the toggles   35.5 N x 3.70 mm =  131.2 N mm; Z  10.59 mm3 ->  12.4 MPa, margin  4.4x
+                                           carriage jammed, crank arm >= 4 mm
+
+RESULT: PASS   (1330 s)
